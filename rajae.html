@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<title>Rajae Ziki · Cloud & AI Portfolio</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Raleway">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+<style>
+  body, h1, h2, h3, h4, h5 {
+    font-family: "Raleway", sans-serif;
+  }
+  /* Rose & blanc customisation */
+  .w3-sidebar {
+    background-color: #fff9fc !important;
+    border-right: 1px solid #ffe0ea;
+  }
+  .w3-sidebar a {
+    color: #b84c6a !important;
+  }
+  .w3-sidebar a:hover {
+    background-color: #ffe4f0 !important;
+    color: #a13e5a !important;
+  }
+  .w3-bar-item.w3-button {
+    font-weight: 500;
+  }
+  .w3-main {
+    background: #fffafc;
+  }
+  .w3-dark-grey, .w3-grey {
+    background-color: #fceef4 !important;
+    color: #2d2a2e !important;
+  }
+  .w3-black, .w3-hover-black:hover {
+    background-color: #e6879e !important;
+    color: white !important;
+  }
+  .w3-btn, .w3-button {
+    background-color: #e6879e;
+    color: white;
+  }
+  .w3-btn:hover, .w3-button:hover {
+    background-color: #d45c7a !important;
+  }
+  .skill-tag {
+    background-color: #ffe4f0;
+    color: #b84c6a;
+    padding: 0.2rem 0.7rem;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    display: inline-block;
+    margin: 0.2rem;
+  }
+  .exp-item {
+    margin-bottom: 1.5rem;
+  }
+  .exp-title {
+    font-weight: 700;
+    font-size: 1rem;
+  }
+  .exp-company {
+    color: #e6879e;
+    font-weight: 500;
+  }
+  .w3-third img {
+    border-radius: 12px;
+    transition: 0.2s;
+  }
+  .w3-third img:hover {
+    opacity: 1;
+    transform: scale(1.02);
+  }
+  .w3-ul li {
+    border-bottom: 1px solid #f0dbe4;
+  }
+  footer .w3-tag {
+    background-color: #ffe0ea;
+    color: #b84c6a;
+  }
+</style>
+<body class="w3-light-grey w3-content" style="max-width:1600px">
+
+<!-- Sidebar/menu -->
+<nav class="w3-sidebar w3-bar-block w3-white w3-animate-left w3-text-grey w3-collapse w3-top w3-center" style="z-index:3;width:300px;font-weight:bold" id="mySidebar"><br>
+  <h3 class="w3-padding-64 w3-center"><b>RAJAE<br>ZIKI</b></h3>
+  <h3 class="w3-padding-64 w3-center">Business | Leadership | Entrepreneurial | Cloud, AI , Data Scientist & Business Analysis Engineer</h3>
+  <a href="javascript:void(0)" onclick="w3_close()" class="w3-bar-item w3-button w3-padding w3-hide-large">CLOSE</a>
+  <a href="#" onclick="w3_close()" class="w3-bar-item w3-button">PORTFOLIO</a> 
+  <a href="#about" onclick="w3_close()" class="w3-bar-item w3-button">ABOUT ME</a> 
+  <a href="#contact" onclick="w3_close()" class="w3-bar-item w3-button">CONTACT</a>
+</nav>
+
+<!-- Top menu on small screens -->
+<header class="w3-container w3-top w3-hide-large w3-white w3-xlarge w3-padding-16">
+  <span class="w3-left w3-padding">RAJAE ZIKI</span>
+  <a href="javascript:void(0)" class="w3-right w3-button w3-white" onclick="w3_open()">☰</a>
+</header>
+
+<!-- Overlay effect when opening sidebar on small screens -->
+<div class="w3-overlay w3-hide-large w3-animate-opacity" onclick="w3_close()" style="cursor:pointer" title="close side menu" id="myOverlay"></div>
+
+<!-- !PAGE CONTENT! -->
+<div class="w3-main" style="margin-left:300px">
+
+  <!-- Push down content on small screens --> 
+  <div class="w3-hide-large" style="margin-top:83px"></div>
+  
+  <!-- Photo grid (projects visual) -->
+  <div class="w3-row">
+    <div class="w3-third">
+      <img src="images/rajae1(1).jpeg" style="width:100%" onclick="onClick(this)" alt="AI-driven dashboard for African AI services">
+      <img src="images/rajae21.jpeg" style="width:100%" onclick="onClick(this)" alt="VMware virtualization infrastructure">
+      <img src="images/rajae445.jpeg" style="width:100%" onclick="onClick(this)" alt="Face detection API with YOLO">
+       
+    </div>
+    <div class="w3-third">
+      <img src="images/rajae55.jpeg" style="width:100%" onclick="onClick(this)" alt="Agentic AI Chatbot - NLP + LLM">
+      <img src="images/rajae77.jpeg" style="width:100%" onclick="onClick(this)" alt="AIoT Smart Waste Management">
+      <img src="images/rajae61.jpeg" style="width:100%" onclick="onClick(this)" alt="Cancer Cell Detection & Chip">
+      <img src="images/rajae41.jpeg" style="width:100%" onclick="onClick(this)" alt="Cancer Cell Detection & Chip">
+       <img src="images/rajae51.jpeg" style="width:100%" onclick="onClick(this)" alt="Cancer Cell Detection & Chip">
+    </div>
+    <div class="w3-third">
+      <img src="images/rajae77774.jpeg" style="width:100%" onclick="onClick(this)" alt="Power BI dashboards & MLOps">
+      <img src="images/rajae556.jpeg" style="width:100%" onclick="onClick(this)" alt="Harvard HNMUN Delegate">
+      <img src="images/rajae99.jpeg" style="width:100%" onclick="onClick(this)" alt="AIESEC volunteer Turkey & Tunisia">
+    </div>
+    <div class="w3-third">
+      <img src="images/rajae59.jpeg" style="width:100%" onclick="onClick(this)" alt="Power BI dashboards & MLOps">
+      <img src="images/rajae44.jpeg" style="width:100%" onclick="onClick(this)" alt="Harvard HNMUN Delegate">
+      <img src="images/rajae81.jpeg" style="width:100%" onclick="onClick(this)" alt="AIESEC volunteer Turkey & Tunisia">
+     
+    </div>
+    
+  </div>
+
+  <!-- Modal for full size images on click-->
+  <div id="modal01" class="w3-modal w3-black" style="padding-top:0" onclick="this.style.display='none'">
+    <span class="w3-button w3-black w3-xlarge w3-display-topright">×</span>
+    <div class="w3-modal-content w3-animate-zoom w3-center w3-transparent w3-padding-64">
+      <img id="img01" class="w3-image">
+      <p id="caption"></p>
+    </div>
+  </div>
+
+  <!-- About section (full details) -->
+  <div class="w3-container w3-dark-grey w3-center w3-text-grey w3-padding-32" id="about">
+    <h4><b>About Me</b></h4>
+   
+    <div class="w3-content w3-justify" style="max-width:800px">
+      <h4>Rajae Ziki</h4>
+      <p>Data Scientist & AI Engineer with hands‑on experience in cloud infrastructure, MLOps, and production‑grade AI systems. I combine technical expertise with business strategy to build scalable, intelligent solutions that drive growth. Background includes global leadership (Harvard negotiations, AIESEC) and a strong entrepreneurial mindset.</p>
+      <p><i class="fas fa-envelope"></i> rajaeziki.maroc@gmail.com &nbsp;&nbsp; <i class="fas fa-phone-alt"></i> +212 632-807766</p>
+      <p><i class="fab fa-linkedin"></i> <a href="https://www.linkedin.com/in/ziki-rajae-11549a1bb" target="_blank">linkedin.com/in/ziki-rajae</a> &nbsp;&nbsp; <i class="fab fa-github"></i> <a href="https://github.com/rajaeziki" target="_blank">github.com/rajaeziki</a></p>
+      <hr class="w3-opacity">
+
+      <h4 class="w3-padding-16">Technical Skills</h4>
+      <div class="w3-row-padding">
+        <div class="w3-half">
+          <p><strong>Programming & Frameworks</strong></p>
+          <div><span class="skill-tag">Python</span> <span class="skill-tag">R</span> <span class="skill-tag">Flask</span> <span class="skill-tag">Django</span> <span class="skill-tag">React</span></div>
+          <p><strong>ML & Deep Learning</strong></p>
+          <div><span class="skill-tag">TensorFlow</span> <span class="skill-tag">Keras</span> <span class="skill-tag">PyTorch</span> <span class="skill-tag">Scikit-learn</span> <span class="skill-tag">Pandas/NumPy</span></div>
+          <p><strong>Cloud & DevOps</strong></p>
+          <div><span class="skill-tag">VMware (vSphere/vSAN)</span> <span class="skill-tag">Docker</span> <span class="skill-tag">AWS</span> <span class="skill-tag">Oracle Cloud</span> <span class="skill-tag">MLOps</span></div>
+        </div>
+        <div class="w3-half">
+          <p><strong>Databases & BI</strong></p>
+          <div><span class="skill-tag">MySQL</span> <span class="skill-tag">SQL Server</span> <span class="skill-tag">Oracle</span> <span class="skill-tag">PostgreSQL</span> <span class="skill-tag">Power BI</span> <span class="skill-tag">Hadoop</span></div>
+          <p><strong>Analytical & AI</strong></p>
+          <div><span class="skill-tag">Statistical Analysis</span> <span class="skill-tag">NLP</span> <span class="skill-tag">LLMs</span> <span class="skill-tag">Operations Research</span></div>
+          <p><strong>Soft Skills</strong></p>
+          <div><span class="skill-tag">Negotiation (Harvard)</span> <span class="skill-tag">Public Speaking</span> <span class="skill-tag">Team Collaboration</span> <span class="skill-tag">Agile/Scrum</span></div>
+        </div>
+      </div>
+      <hr class="w3-opacity">
+
+      <h4 class="w3-padding-16">Professional Experience</h4>
+      <div class="exp-item">
+        <div class="exp-title">Data Scientist & AI, Cloud Intern</div>
+        <div class="exp-company">UM6P – Benguerir | Feb 2026 – Jun 2026</div>
+        <p>Designed AI-driven dashboard & UI for African AI services, architected scalable data pipelines & MLOps workflows, integrated Power BI dashboards with automated data processing.</p>
+      </div>
+      <div class="exp-item">
+        <div class="exp-title">Infrastructure Virtualization Intern</div>
+        <div class="exp-company">INEOS – Casablanca | July 2025</div>
+        <p>Deployed VMware infrastructure, improved scalability by 40%, reduced deployment time by 25% via automation. Hands-on with vSphere, vSAN, NSX.</p>
+      </div>
+      <div class="exp-item">
+        <div class="exp-title">AI Engineer Intern</div>
+        <div class="exp-company">Geerd – Casablanca | July 2024</div>
+        <p>Real-time face detection (YOLO, CNNs) with 95% accuracy + Agentic AI Chatbot (LLM) improving support efficiency by 35%. Tech: Flask, React, Python.</p>
+      </div>
+      <div class="exp-item">
+        <div class="exp-title">International Delegate – HNMUN</div>
+        <div class="exp-company">Harvard National Model UN – New York | Feb 2025</div>
+        <p>Represented Morocco, advanced negotiation & public speaking, collaborated on global policy solutions.</p>
+      </div>
+      <div class="exp-item">
+        <div class="exp-title">Aspiring Business Owner</div>
+        <div class="exp-company">Aihub | Feb 2026 – present</div>
+        <p>Designing cloud-based architecture integrating business intelligence and scalable business solutions.</p>
+      </div>
+      <div class="exp-item">
+        <div class="exp-title">Marketing Staff / Event Coordinator</div>
+        <div class="exp-company">AgileBdarija (ABD) | Feb 2026 – present</div>
+        <p>Coordinated events, supported marketing campaigns to drive audience engagement.</p>
+      </div>
+      <div class="exp-item">
+        <div class="exp-title">AIESEC Active Volunteer</div>
+        <div class="exp-company">Turkey & Tunisia | 2022–2023</div>
+        <p>Community engagement initiatives, cross-cultural leadership.</p>
+      </div>
+      <hr class="w3-opacity">
+
+      <h4 class="w3-padding-16">Selected Projects</h4>
+      <div class="w3-row-padding">
+        <div class="w3-half">
+          <p><strong>📊 Data Visualization & Mining</strong><br>Python, Power BI, Tableau, SQL – interactive dashboards.</p>
+          <p><strong>🧬 Cancer Cell Detection & Chip</strong><br>Real-time classification, prototype chip design.</p>
+        </div>
+        <div class="w3-half">
+          <p><strong>👁️ Eyes Guard App</strong><br>Django, Face Recognition – real-time vigilance.</p>
+          <p><strong>🗑️ AIoT Smart Waste</strong><br>ESP32, AWS, AI – intelligent waste management.</p>
+        </div>
+      </div>
+      <hr class="w3-opacity">
+
+      <h4 class="w3-padding-16">Certifications & Awards</h4>
+      <p><span class="skill-tag">Cloud Computing Basics (Huawei)</span> <span class="skill-tag">Machine Learning with Python (IBM)</span> <span class="skill-tag">Oracle Cloud Gen AI Professional</span> <span class="skill-tag">Data Visualization (Kaggle)</span></p>
+      <p><span class="skill-tag">🏆 NASA Space Apps Challenge – National Winner</span> <span class="skill-tag">⚙️ Geeks Institute Hackathon – Data Scientist</span></p>
+      <hr class="w3-opacity">
+
+      <h4 class="w3-padding-16">Languages</h4>
+      <p><span class="skill-tag">Arabic (Native)</span> <span class="skill-tag">English (Fluent)</span> <span class="skill-tag">French (Fluent)</span></p>
+      <p><button class="w3-button w3-light-grey w3-padding-large w3-margin-top w3-margin-bottom" onclick="window.open('https://github.com/rajaeziki', '_blank')"><i class="fab fa-github"></i> Explore GitHub</button></p>
+    </div>
+  </div>
+
+  <!-- Contact section with mailing list style -->
+  <div class="w3-container w3-light-grey w3-padding-32 w3-padding-large" id="contact">
+    <div class="w3-content" style="max-width:600px">
+      <h4 class="w3-center"><b>Join my mailing list</b></h4>
+      <p>Sign up to receive weekly insights on AI, cloud architecture, and data innovation — and to get exclusive updates on my projects.</p>
+      <form action="https://formspree.io/f/xwvwpdln" method="post">
+        <div class="w3-section">
+          <label>First Name</label>
+          <input class="w3-input w3-border" type="text" name="Name" required>
+        </div>
+        <div class="w3-section">
+          <label>Country</label>
+          <select class="w3-input w3-border" name="country">
+            <option>Morocco</option><option>France</option><option>USA</option><option>Canada</option><option>Other</option>
+          </select>
+        </div>
+        <div class="w3-section">
+          <label>Email Address</label>
+          <input class="w3-input w3-border" type="email" name="Email" required>
+        </div>
+        <button type="submit" class="w3-button w3-block w3-black w3-margin-bottom">Sign Up</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="w3-container w3-padding-32 w3-grey">  
+    <div class="w3-row-padding">
+      <div class="w3-third">
+        <h3>Rajae Ziki</h3>
+        <p>Inspired by Cloud, Data, AI, and Business Analysis Engineering. Passionate about creating innovative, scalable solutions that drive growth.</p>
+        <p><i class="fas fa-envelope"></i> rajaeziki.maroc@gmail.com<br><i class="fas fa-phone-alt"></i> +212 632-807766</p>      
+      </div>
+      <div class="w3-third">
+        <h3>Quick Links</h3>
+        <ul class="w3-ul">
+          <li><a href="#" style="text-decoration: none;">Portfolio</a></li>
+          <li><a href="#about" style="text-decoration: none;">About Me</a></li>
+          <li><a href="#contact" style="text-decoration: none;">Contact</a></li>
+          <li><a href="https://github.com/rajaeziki" target="_blank">GitHub</a></li>
+        </ul>
+      </div>
+      <div class="w3-third">
+        <h3>Core Focus</h3>
+        <p><span class="w3-tag w3-small w3-margin-bottom">Cloud Architecture</span> <span class="w3-tag w3-small w3-margin-bottom">MLOps</span> <span class="w3-tag w3-small w3-margin-bottom">LLMs</span> <span class="w3-tag w3-small w3-margin-bottom">Data Engineering</span> <span class="w3-tag w3-small w3-margin-bottom">Power BI</span> <span class="w3-tag w3-small w3-margin-bottom">AI Strategy</span></p>
+      </div>
+    </div>
+  </footer>
+  
+
+<!-- End page content -->
+</div>
+
+<script>
+// Script to open and close sidebar
+function w3_open() {
+  document.getElementById("mySidebar").style.display = "block";
+  document.getElementById("myOverlay").style.display = "block";
+}
+function w3_close() {
+  document.getElementById("mySidebar").style.display = "none";
+  document.getElementById("myOverlay").style.display = "none";
+}
+// Modal Image Gallery
+function onClick(element) {
+  document.getElementById("img01").src = element.src;
+  document.getElementById("modal01").style.display = "block";
+  var captionText = document.getElementById("caption");
+  captionText.innerHTML = element.alt;
+}
+</script>
+
+</body>
+</html>
